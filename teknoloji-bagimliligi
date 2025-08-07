@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Teknoloji Bağımlılığı</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>Teknoloji Bağımlılığı Nedir?</h1>
+    <p>Teknoloji bağımlılığı, bireylerin dijital cihazlara ve internet kullanımına aşırı derecede bağımlı hale gelmesi durumudur. Bu durum; sosyal ilişkileri, akademik başarıyı ve genel yaşam kalitesini olumsuz etkileyebilir.</p>
+    
+    <h2>Belirtileri Nelerdir?</h2>
+    <ul>
+        <li>Uzun saatler boyunca telefon, tablet veya bilgisayar kullanmak</li>
+        <li>İnternet erişimi olmadığında huzursuzluk hissetmek</li>
+        <li>Yüz yüze iletişimden kaçınmak</li>
+        <li>Sosyal medyada fazla zaman geçirmek</li>
+    </ul>
+
+    <h2>Çözüm Önerileri</h2>
+    <ul>
+        <li>Günlük teknoloji kullanımına zaman sınırlamaları koymak</li>
+        <li>Aile ve arkadaşlarla daha fazla vakit geçirmek</li>
+        <li>Teknoloji dışında hobiler edinmek</li>
+        <li>Gerekirse profesyonel destek almak</li>
+    </ul>
+
+    <img src="https://sezarhospital.com.tr/wp-content/uploads/2017/01/cocuk.jpg" alt="Teknoloji Bağımlılığı Görseli" width="500">
+
+</body>
+</html>
+
+
+
+body {
+    font-family: 'Inter', sans-serif;
+    font-size: 14px;
+    background-color: #ffffff; /* Beyaz arka plan */
+    color: #333333;
+    margin: 0;
+    padding: 0 20px;
+}
+
+/* Başlıklar */
+h1 {
+    color: #5988FF; /* Mavi */
+    font-size: 32px;
+    font-family: 'Inter', sans-serif;
+    margin-top: 30px;
+}
+
+/* Hover yani fare üzerine gelince animasyon çalışsın */
+h1:hover {
+    animation: color-change 3s infinite;
+}
+
+
+h2 {
+    color: #FD98FB; /* Pembe */
+    font-size: 24px;
+    border-bottom: 2px solid #FD98FB;
+    padding-bottom: 5px;
+    margin-top: 25px;
+}
+
+
+@keyframes color-change {
+    0% {
+      color: rgb(45, 144, 184);
+    }
+  
+    50% {
+      color: red;
+    }
+  
+    100% {
+      color: blue;
+    }
+}
+
+h1 {
+    animation: color-change 3s infinite;
+}
+/* Paragraflar */
+p {
+    line-height: 1.6;
+    margin: 15px 0;
+}
+
+/* Liste */
+ul {
+    background-color: #D6FF6B; /* Yeşil */
+    padding: 15px;
+    border-radius: 10px;
+    list-style-type: square;
+}
+
+ul li {
+    margin-bottom: 8px;
+}
+
+/* Görsel */
+img {
+    display: block;
+    margin: 30px auto;
+    border: 4px solid #5988FF;
+    border-radius: 10px;
+    max-width: 100%;
+    height: auto;
+}
+
+/* Responsive uyumluluk için küçük bir eklenti */
+@media (max-width: 600px) {
+    h1 {
+        font-size: 24px;
+    }
+
+    h2 {
+        font-size: 20px;
+    }
+
+    body {
+        font-size: 12px;
+    }
+}
+
